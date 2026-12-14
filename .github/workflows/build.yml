@@ -9,5 +9,5 @@ jobs:
           with:
             distribution: temurin
             java-version: '17'
-        - run: chomd +x gradlew
-        - run: ./gradlew assembleDebug
+        - run: sed -i 's/\r$//' gradlew
+        - run: bash gradlew assembleDebug
